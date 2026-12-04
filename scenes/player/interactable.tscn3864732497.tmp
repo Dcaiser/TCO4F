@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://c66pkyrapvw4g"]
+
+[ext_resource type="Script" uid="uid://keicv02bw46k" path="res://scenes/player/interactable.gd" id="1_w1nks"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uj04i"]
+size = Vector2(32, 32)
+
+[node name="Interactable" type="Area2D" unique_id=41170664]
+script = ExtResource("1_w1nks")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1102307283]
+shape = SubResource("RectangleShape2D_uj04i")
+
+[node name="Prompt" type="Label" parent="." unique_id=1927054721]
+visible = false
+offset_left = 110.0
+offset_top = 155.0
+offset_right = 194.0
+offset_bottom = 178.0
+text = "E - interact"
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=1206086895]

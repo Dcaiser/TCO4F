@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bftsgtuq8mdf8"]
+
+[ext_resource type="PackedScene" uid="uid://cs3i0pcq2qyxl" path="res://scenes/player/player.tscn" id="1_hyk8p"]
+[ext_resource type="PackedScene" uid="uid://c66pkyrapvw4g" path="res://scenes/player/interactable.tscn" id="2_iuonh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uj04i"]
+size = Vector2(400, 20)
+
+[node name="main" type="Node2D" unique_id=306544103]
+
+[node name="player" parent="." unique_id=661241324 instance=ExtResource("1_hyk8p")]
+
+[node name="ground" type="StaticBody2D" parent="." unique_id=1147223193]
+position = Vector2(173, 100)
+constant_linear_velocity = Vector2(0, 100)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ground" unique_id=2006797053]
+position = Vector2(1, 28)
+shape = SubResource("RectangleShape2D_uj04i")
+
+[node name="Interactable" parent="." unique_id=41170664 instance=ExtResource("2_iuonh")]
+position = Vector2(98, 100)
